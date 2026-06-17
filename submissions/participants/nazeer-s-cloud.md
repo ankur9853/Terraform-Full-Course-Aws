@@ -6,9 +6,9 @@
 **Personal Practice Repo:** https://github.com/nazeer-s-cloud/Terraform-Full-Course-Aws/tree/main/lessons/day01/day01_task_submission
 
 ## Progress Overview
-- **Days Completed:** 1/30
-- **Current Streak:** 1 day
-- **Last Submission:** 2025-11-25
+- **Days Completed:** 4/30
+- **Current Streak:** 2 days
+- **Last Submission:** 2025-11-27
 
 ---
 
@@ -27,6 +27,60 @@
 ### 🎯 Key Learnings
 
 Today I learned what Terraform is and how it enables Infrastructure as Code on AWS. I understood providers, the state file, and the basic workflow using init, plan, and apply. I also created my first AWS resource using Terraform. This gives me a clean foundation to continue the remaining challenge.
+
+---
+
+## Day 4: Terraform State, Remote State, State Locking with S3
+**Date:** 2025-11-28  
+**Status:** ✅ Completed
+
+### 📝 Blog Post
+[Day 4 - Terraform State, Remote State, State Locking with S3](https://nazeer-s-cloud.hashnode.dev/day-04-understanding-terraform-state-and-remote-state-with-s3)
+
+### 🔗 Links
+- **Social Media:** [Post](https://www.linkedin.com/posts/nazeer-s-cloud_30daysofawsterraform-aws-terraform-activity-7400117727920779264-gnTi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD_3vmkBmtPwplLWDSDQ6NtcJOwszyHs10U)
+- **Code Repository:** [GitHub](https://github.com/nazeer-s-cloud/Terraform-Full-Course-Aws/tree/main/lessons/day04/day04_task_submission)
+- **Issue:** [#198](https://github.com/piyushsachdeva/Terraform-Full-Course-Aws/issues/198)
+
+### 🎯 Key Learnings
+
+Today I learned how Terraform stores infrastructure information inside a state file. I also configured remote state using an S3 backend. I understood the importance of state locking and learned that DynamoDB locking is now deprecated, as S3 provides built-in server-side locking. This helps in collaboration and prevents state corruption.
+
+---
+
+## Day 2: Terraform Versioning, Provider Versioning, AWS CLI Setup
+**Date:** 2025-11-26  
+**Status:** ✅ Completed
+
+### 📝 Blog Post
+[Day 2 - Terraform Versioning, Provider Versioning, AWS CLI Setup](https://hashnode.com/post/cmiftrouf000e02la5gpz9ubp)
+
+### 🔗 Links
+- **Social Media:** [Post](https://www.linkedin.com/posts/nazeer-s-cloud_230-terraform-aws-provider-explained-activity-7399387539016617984-7GpM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_3vmkBmtPwplLWDSDQ6NtcJOwszyHs10U)
+- **Code Repository:** [GitHub](https://hashnode.com/post/cmiftrouf000e02la5gpz9ubp)
+- **Issue:** [#98](https://github.com/piyushsachdeva/Terraform-Full-Course-Aws/issues/98)
+
+### 🎯 Key Learnings
+
+Today I learned how Terraform handles versioning for both Terraform core and providers. I understood version constraints (=, >=, <=, ~>, ranges) and how they prevent breaking changes. I also installed and configured AWS CLI, which is required for Terraform to interact with AWS. This forms the foundation before building real infrastructure.
+
+---
+
+## Day 3: AWS CLI Configuration & S3 Bucket Creation
+**Date:** 2025-11-27  
+**Status:** ✅ Completed
+
+### 📝 Blog Post
+[Day 3 - AWS CLI Configuration & S3 Bucket Creation](https://nazeer-s-cloud.hashnode.dev/day-03-creating-my-first-s3-bucket-using-aws-cli-and-terraform)
+
+### 🔗 Links
+- **Social Media:** [Post](https://www.linkedin.com/posts/nazeer-s-cloud_330-create-an-aws-s3-bucket-using-terraform-activity-7399677389053681664-0Qpc?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD_3vmkBmtPwplLWDSDQ6NtcJOwszyHs10U)
+- **Code Repository:** [GitHub](https://github.com/nazeer-s-cloud/Terraform-Full-Course-Aws/tree/main/lessons/day03/day03_task_submission)
+- **Issue:** [#141](https://github.com/piyushsachdeva/Terraform-Full-Course-Aws/issues/141)
+
+### 🎯 Key Learnings
+
+Today I learned how to configure AWS CLI using access keys and verify authentication. I also created my first S3 bucket using both AWS CLI and Terraform. This helped me understand how Terraform interacts with AWS after authentication is complete.
 
 ---
 
